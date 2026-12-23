@@ -1,0 +1,197 @@
+{
+ "about": "Do the textbook 95 percent ranges hold for pass/fail boards? 400 simulated boards per line.",
+ "lines": [
+  {
+   "shape": "exam board",
+   "portable": 0.0,
+   "inside": 0.9375,
+   "range_too_low": 0.02,
+   "range_too_high": 0.0425,
+   "width": 0.28513
+  },
+  {
+   "shape": "exam board",
+   "portable": 0.3,
+   "inside": 0.9225,
+   "range_too_low": 0.0325,
+   "range_too_high": 0.045,
+   "width": 0.38522
+  },
+  {
+   "shape": "exam board",
+   "portable": 0.6,
+   "inside": 0.9475,
+   "range_too_low": 0.03,
+   "range_too_high": 0.0225,
+   "width": 0.40295
+  },
+  {
+   "shape": "exam board",
+   "portable": 0.9,
+   "inside": 0.92,
+   "range_too_low": 0.0375,
+   "range_too_high": 0.0425,
+   "width": 0.37901
+  },
+  {
+   "shape": "8 models, 3 harnesses, 3 runs",
+   "portable": 0.0,
+   "inside": 0.9575,
+   "range_too_low": 0.0175,
+   "range_too_high": 0.025,
+   "width": 0.90634
+  },
+  {
+   "shape": "8 models, 3 harnesses, 3 runs",
+   "portable": 0.3,
+   "inside": 0.95,
+   "range_too_low": 0.0225,
+   "range_too_high": 0.0275,
+   "width": 0.94343
+  },
+  {
+   "shape": "8 models, 3 harnesses, 3 runs",
+   "portable": 0.6,
+   "inside": 0.955,
+   "range_too_low": 0.0125,
+   "range_too_high": 0.0325,
+   "width": 0.93407
+  },
+  {
+   "shape": "8 models, 3 harnesses, 3 runs",
+   "portable": 0.9,
+   "inside": 0.9425,
+   "range_too_low": 0.0275,
+   "range_too_high": 0.03,
+   "width": 0.88204
+  },
+  {
+   "shape": "8 models, 3 harnesses, one run",
+   "portable": 0.0,
+   "inside": 0.9475,
+   "range_too_low": 0.015,
+   "range_too_high": 0.0375,
+   "width": 0.90161
+  },
+  {
+   "shape": "8 models, 3 harnesses, one run",
+   "portable": 0.3,
+   "inside": 0.9525,
+   "range_too_low": 0.03,
+   "range_too_high": 0.0175,
+   "width": 0.94318
+  },
+  {
+   "shape": "8 models, 3 harnesses, one run",
+   "portable": 0.6,
+   "inside": 0.9575,
+   "range_too_low": 0.0225,
+   "range_too_high": 0.02,
+   "width": 0.94298
+  },
+  {
+   "shape": "8 models, 3 harnesses, one run",
+   "portable": 0.9,
+   "inside": 0.945,
+   "range_too_low": 0.02,
+   "range_too_high": 0.035,
+   "width": 0.93122
+  },
+  {
+   "shape": "5 models, 4 harnesses, one run",
+   "portable": 0.0,
+   "inside": 0.96,
+   "range_too_low": 0.0175,
+   "range_too_high": 0.0225,
+   "width": 0.86226
+  },
+  {
+   "shape": "5 models, 4 harnesses, one run",
+   "portable": 0.3,
+   "inside": 0.945,
+   "range_too_low": 0.03,
+   "range_too_high": 0.025,
+   "width": 0.9389
+  },
+  {
+   "shape": "5 models, 4 harnesses, one run",
+   "portable": 0.6,
+   "inside": 0.945,
+   "range_too_low": 0.025,
+   "range_too_high": 0.03,
+   "width": 0.90571
+  },
+  {
+   "shape": "5 models, 4 harnesses, one run",
+   "portable": 0.9,
+   "inside": 0.96,
+   "range_too_low": 0.0225,
+   "range_too_high": 0.0175,
+   "width": 0.82026
+  },
+  {
+   "shape": "3 models, 6 harnesses, one run",
+   "portable": 0.0,
+   "inside": 0.9375,
+   "range_too_low": 0.0275,
+   "range_too_high": 0.035,
+   "width": 0.96296
+  },
+  {
+   "shape": "3 models, 6 harnesses, one run",
+   "portable": 0.3,
+   "inside": 0.955,
+   "range_too_low": 0.025,
+   "range_too_high": 0.02,
+   "width": 0.98598
+  },
+  {
+   "shape": "3 models, 6 harnesses, one run",
+   "portable": 0.6,
+   "inside": 0.935,
+   "range_too_low": 0.0325,
+   "range_too_high": 0.0325,
+   "width": 0.95436
+  },
+  {
+   "shape": "3 models, 6 harnesses, one run",
+   "portable": 0.9,
+   "inside": 0.95,
+   "range_too_low": 0.025,
+   "range_too_high": 0.025,
+   "width": 0.93767
+  },
+  {
+   "shape": "13 models, 2 harnesses, one run",
+   "portable": 0.0,
+   "inside": 0.95,
+   "range_too_low": 0.015,
+   "range_too_high": 0.035,
+   "width": 1.03397
+  },
+  {
+   "shape": "13 models, 2 harnesses, one run",
+   "portable": 0.3,
+   "inside": 0.9475,
+   "range_too_low": 0.035,
+   "range_too_high": 0.0175,
+   "width": 1.02881
+  },
+  {
+   "shape": "13 models, 2 harnesses, one run",
+   "portable": 0.6,
+   "inside": 0.935,
+   "range_too_low": 0.035,
+   "range_too_high": 0.03,
+   "width": 0.99535
+  },
+  {
+   "shape": "13 models, 2 harnesses, one run",
+   "portable": 0.9,
+   "inside": 0.95,
+   "range_too_low": 0.03,
+   "range_too_high": 0.02,
+   "width": 0.9628
+  }
+ ]
+}

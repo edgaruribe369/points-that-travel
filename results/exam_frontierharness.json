@@ -1,0 +1,378 @@
+{
+ "about": "Our own derived numbers for the exam board. Forecast errors are squared errors, 1 = expecting no gain.",
+ "fh": {
+  "common": 0.00096,
+  "seen": 0.0022,
+  "common_t": 0.01362,
+  "seen_t": 0.06797,
+  "tasks": 62.0,
+  "luck": 0.00068,
+  "luck_t": 0.04247,
+  "swaps": 231,
+  "beta": 0.43701,
+  "typical": 4.68794,
+  "luck_share": 0.31167,
+  "portability": 0.63488,
+  "typical_true": 3.88938,
+  "reliability": 0.68833,
+  "beta_model": 0.66459,
+  "port_model": 0.81613,
+  "typical_model_true": 5.48082,
+  "rate": 0.57672,
+  "runs": 27280,
+  "passes": 15733,
+  "icc": 0.43701,
+  "icc_model": 0.66459,
+  "err": {
+   "beta": [
+    0.09049,
+    0.09931,
+    0.11912
+   ],
+   "portability": [
+    0.12221,
+    0.14449,
+    0.12833
+   ]
+  },
+  "err_model_gap": [
+   0.09936,
+   0.17118,
+   0.11958
+  ],
+  "luck_alone": 0.05945
+ },
+ "four_once_wins": 5.0,
+ "explained": {
+  "1x1": 0.14338,
+  "1x2": 0.21152,
+  "1x4": 0.27745,
+  "2x1": 0.23393,
+  "2x2": 0.31732,
+  "2x4": 0.38614,
+  "4x1": 0.34189,
+  "4x2": 0.42315,
+  "4x4": 0.48021,
+  "8x1": 0.44444,
+  "8x2": 0.50783,
+  "8x4": 0.54682,
+  "16x1": 0.52286,
+  "16x2": 0.56429,
+  "16x4": 0.58757
+ },
+ "lead_arrives": 0.45445,
+ "agree": 0.66046,
+ "agree_formula": 0.64396,
+ "speed": {
+  "solved": {
+   "rate": 0.57672,
+   "beta": 0.43701,
+   "typical": 4.68794,
+   "common": 9.60399,
+   "portability": 0.63488
+  },
+  "timeout": {
+   "rate": 0.11312,
+   "beta": 0.42473,
+   "typical": 3.73978,
+   "common": 5.94027,
+   "portability": 0.56929
+  },
+  "wrong": {
+   "rate": 0.31015,
+   "beta": 0.15075,
+   "typical": 4.07077,
+   "common": 2.49813,
+   "portability": 0.21344
+  },
+  "cross": 0.58279,
+  "share": 0.61852
+ },
+ "reruns400": {
+  "sd": 0.01835,
+  "mean": 0.16789,
+  "within": 0.955,
+  "bound": 0.025,
+  "share_of_runs": 0.05865,
+  "runs_once": 6820,
+  "port_range": [
+   0.57711,
+   0.7055
+  ]
+ },
+ "one_run": {
+  "beta": [
+   0.24009,
+   0.14103,
+   0.21089,
+   0.19446
+  ],
+  "beta_formula": 0.22584,
+  "luck_at_most": [
+   0.71111,
+   0.63645,
+   0.88097,
+   0.73748
+  ],
+  "luck_true": 0.64428,
+  "ceiling_ratio": [
+   1.18081,
+   1.13506,
+   1.21294,
+   1.13531
+  ]
+ },
+ "hidden_models": {
+  "about": "'JxR' = J known models with R runs each. One model at a time was hidden.",
+  "mean_errors": {
+   "1x1": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.91638,
+    "discounted_by_the_formula": 0.901,
+    "full_average": 2.10827
+   },
+   "1x2": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.87165,
+    "discounted_by_the_formula": 0.85422,
+    "full_average": 1.45342
+   },
+   "1x4": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.82441,
+    "discounted_by_the_formula": 0.80862,
+    "full_average": 1.12599
+   },
+   "2x1": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.85551,
+    "discounted_by_the_formula": 0.8393,
+    "full_average": 1.31035
+   },
+   "2x2": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.79911,
+    "discounted_by_the_formula": 0.78239,
+    "full_average": 0.99978
+   },
+   "2x4": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.74944,
+    "discounted_by_the_formula": 0.73503,
+    "full_average": 0.84449
+   },
+   "3x1": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.81008,
+    "discounted_by_the_formula": 0.79699,
+    "full_average": 1.04438
+   },
+   "3x2": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.75287,
+    "discounted_by_the_formula": 0.73935,
+    "full_average": 0.84857
+   },
+   "3x4": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.70789,
+    "discounted_by_the_formula": 0.69574,
+    "full_average": 0.75066
+   },
+   "4x1": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.77509,
+    "discounted_by_the_formula": 0.76609,
+    "full_average": 0.91139
+   },
+   "4x2": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.72089,
+    "discounted_by_the_formula": 0.71061,
+    "full_average": 0.77296
+   },
+   "4x4": {
+    "discounted_by_a_multiplier_from_the_known_models": 0.68148,
+    "discounted_by_the_formula": 0.67126,
+    "full_average": 0.70374
+   }
+  },
+  "discounted_error_for_each_of_the_five_hidden_models": {
+   "1x1": [
+    0.87192,
+    0.83617,
+    0.91247,
+    1.05741,
+    0.91146
+   ],
+   "1x2": [
+    0.81216,
+    0.76657,
+    0.86682,
+    1.07605,
+    0.85885
+   ],
+   "1x4": [
+    0.75516,
+    0.70361,
+    0.81995,
+    1.08938,
+    0.79919
+   ],
+   "2x1": [
+    0.77706,
+    0.73026,
+    0.85592,
+    1.07025,
+    0.84887
+   ],
+   "2x2": [
+    0.70718,
+    0.64407,
+    0.79977,
+    1.09591,
+    0.77836
+   ],
+   "2x4": [
+    0.65285,
+    0.5764,
+    0.75139,
+    1.11718,
+    0.71092
+   ],
+   "3x1": [
+    0.70532,
+    0.65617,
+    0.8164,
+    1.0711,
+    0.80227
+   ],
+   "3x2": [
+    0.64044,
+    0.56861,
+    0.7594,
+    1.10376,
+    0.72634
+   ],
+   "3x4": [
+    0.59667,
+    0.50568,
+    0.71525,
+    1.13073,
+    0.66129
+   ],
+   "4x1": [
+    0.64958,
+    0.60145,
+    0.78722,
+    1.06829,
+    0.76624
+   ],
+   "4x2": [
+    0.59432,
+    0.51746,
+    0.73243,
+    1.10759,
+    0.68995
+   ],
+   "4x4": [
+    0.56117,
+    0.46066,
+    0.69292,
+    1.13876,
+    0.62949
+   ]
+  }
+ },
+ "what_a_seen_gain_means": {
+  "about": "All pairs of a model with a seen gain and another model, sorted by the size of the seen gain. Gains in points.",
+  "lines": [
+   {
+    "from": 0.1,
+    "to": 2,
+    "cases": 1336,
+    "mean_seen_gain": 1.02134,
+    "mean_gain_of_the_other_model": 0.49498,
+    "mean_gain_promised_by_the_rule": 0.44633,
+    "share_of_cases_in_which_the_other_model_gains": 0.52171,
+    "this_share_as_promised": 0.54215
+   },
+   {
+    "from": 2,
+    "to": 4,
+    "cases": 1420,
+    "mean_seen_gain": 2.81577,
+    "mean_gain_of_the_other_model": 1.20144,
+    "mean_gain_promised_by_the_rule": 1.23051,
+    "share_of_cases_in_which_the_other_model_gains": 0.61197,
+    "this_share_as_promised": 0.61479
+   },
+   {
+    "from": 4,
+    "to": 6,
+    "cases": 912,
+    "mean_seen_gain": 4.69546,
+    "mean_gain_of_the_other_model": 2.34331,
+    "mean_gain_promised_by_the_rule": 2.05194,
+    "share_of_cases_in_which_the_other_model_gains": 0.69846,
+    "this_share_as_promised": 0.68674
+   },
+   {
+    "from": 6,
+    "to": 8,
+    "cases": 456,
+    "mean_seen_gain": 6.67091,
+    "mean_gain_of_the_other_model": 3.05868,
+    "mean_gain_promised_by_the_rule": 2.91523,
+    "share_of_cases_in_which_the_other_model_gains": 0.75877,
+    "this_share_as_promised": 0.75533
+   },
+   {
+    "from": 8,
+    "to": 12,
+    "cases": 232,
+    "mean_seen_gain": 9.12125,
+    "mean_gain_of_the_other_model": 4.52934,
+    "mean_gain_promised_by_the_rule": 3.98604,
+    "share_of_cases_in_which_the_other_model_gains": 0.86207,
+    "this_share_as_promised": 0.82775
+   },
+   {
+    "from": 12,
+    "to": 30,
+    "cases": 100,
+    "mean_seen_gain": 16.46774,
+    "mean_gain_of_the_other_model": 5.83871,
+    "mean_gain_promised_by_the_rule": 7.1965,
+    "share_of_cases_in_which_the_other_model_gains": 0.87,
+    "this_share_as_promised": 0.95606
+   }
+  ]
+ },
+ "a_harness_that_won_on_all_known_models": [
+  {
+   "known_models": 1,
+   "share_that_wins_on_the_next_model": 0.65462,
+   "cases": 4456
+  },
+  {
+   "known_models": 2,
+   "share_that_wins_on_the_next_model": 0.73942,
+   "cases": 4254
+  },
+  {
+   "known_models": 3,
+   "share_that_wins_on_the_next_model": 0.78533,
+   "cases": 2052
+  },
+  {
+   "known_models": 4,
+   "share_that_wins_on_the_next_model": 0.80808,
+   "cases": 396
+  }
+ ],
+ "arrival_by_size_of_the_swap": {
+  "about": "Swaps sorted by size with two of the four runs, arrival counted with the other two, and the other way round.",
+  "lines": [
+   {
+    "smallest_third": 0.16749,
+    "middle_third": 0.25869,
+    "largest_third": 0.44018
+   },
+   {
+    "smallest_third": 0.14486,
+    "middle_third": 0.2151,
+    "largest_third": 0.37981
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "points-that-travel: how to read an agent leaderboard, and what to report after a rerun"
+abstract: "An agent is a language model in a harness, the program that gives it tools and decides when it stops. points-that-travel reads from a leaderboard which share of a harness gain arrives on the next model. That works even if every task was run only once. It also says which reruns may be added to a score, depending on who chose the tasks."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+repository-code: "https://github.com/edgaruribe369/points-that-travel"
+url: "https://github.com/edgaruribe369/points-that-travel"
+license: Apache-2.0
+date-released: 2026-12-22
+keywords:
+  - "agents"
+  - "agent harness"
+  - "leaderboards"
+  - "evaluation"
+  - "benchmarks"
+  - "language models"
+  - "intraclass correlation"
+  - "reruns"

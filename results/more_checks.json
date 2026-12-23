@@ -1,0 +1,228 @@
+{
+ "about": "Checks that were added after the first draft of the paper. No marks were fixed for them.",
+ "rerun_because_the_totals_were_close": {
+  "simulation_100_tasks": {
+   "first_totals_tied": {
+    "cases": 7234,
+    "true_gap_in_tasks": 3.5538,
+    "first_run_shows": 0.0,
+    "repair_for_disagreements_shows": 0.55599,
+    "average_of_two_full_runs_shows": 1.77633,
+    "second_full_run_alone_shows": 3.55267
+   },
+   "first_totals_at_most_2_tasks_apart": {
+    "cases": 33844,
+    "true_gap_in_tasks": 3.76354,
+    "first_run_shows": 0.31879,
+    "repair_for_disagreements_shows": 0.85983,
+    "average_of_two_full_runs_shows": 2.0455,
+    "second_full_run_alone_shows": 3.77222
+   }
+  },
+  "four_lists_first_totals_at_most_1_task_apart_share_of_the_gap_that_is_shown": {
+   "SWE-rebench, Python": {
+    "cases": 151,
+    "repair_for_disagreements": 0.16055,
+    "average_of_two_full_runs": 0.52292
+   },
+   "SWE-rebench, five languages": {
+    "cases": 37,
+    "repair_for_disagreements": 0.19767,
+    "average_of_two_full_runs": 0.52321
+   },
+   "Terminal-Bench 2.0": {
+    "cases": 421,
+    "repair_for_disagreements": 0.18867,
+    "average_of_two_full_runs": 0.52344
+   },
+   "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)": {
+    "cases": 47,
+    "repair_for_disagreements": 0.2049,
+    "average_of_two_full_runs": 0.5526
+   }
+  }
+ },
+ "what_400_repeats_show": {
+  "two_standard_errors_of_the_share_of_luck_in_a_seen_squared_gain": {
+   "FrontierHarness v1.1 (exam board)": 0.09174,
+   "Terminal-Bench 2.0 (practice board)": 0.02147,
+   "HarnessTax, 60 tasks": 0.34615,
+   "HarnessTax, Terminal-Bench 4": 0.17169,
+   "HarnessTax, science": 0.18593,
+   "Right Fit": 0.06498,
+   "Harness Buy, 45 hard tasks": 0.184,
+   "Harness Buy, 447 tasks": 0.06871,
+   "Pairing": 0.01017,
+   "Harbor Index": 0.92931,
+   "HAL SciCode": 0.88673,
+   "HAL GAIA": 0.00527,
+   "HAL tau-bench airline": 0.02343,
+   "HAL CORE-Bench hard": 0.07559,
+   "HAL Online-Mind2Web": 0.02167,
+   "HAL ScienceAgentBench": 0.03181
+  },
+  "portability_of_the_exam_board_with_all_four_runs": [
+   0.57711,
+   0.7055
+  ],
+  "portability_of_the_exam_board_if_it_had_been_run_once": [
+   0.45336,
+   1.05881
+  ],
+  "portability_from_any_two_of_its_four_runs": [
+   0.44059,
+   0.45539,
+   0.5935,
+   0.61466,
+   0.70124,
+   0.96858
+  ]
+ },
+ "if_exactly_half_of_a_gain_arrived_on_every_board": {
+  "boards_expected_below_one_half_of_16": 9.64225,
+  "chance_of_12_or_more": 0.17081
+ },
+ "exam_board_all_three_leave_one_out_errors_together": 0.17956,
+ "exam_board_with_other_choices": {
+  "as in the exam": {
+   "arrival": 0.43701,
+   "portability": 0.63488
+  },
+  "flagged passes count as solved": {
+   "arrival": 0.39317,
+   "portability": 0.52815
+  },
+  "timeouts removed": {
+   "arrival": 0.21358,
+   "portability": 0.33712
+  },
+  "only tasks of tb21 (45)": {
+   "arrival": 0.4348,
+   "portability": 0.5914
+  },
+  "only tasks of tb4 (17)": {
+   "arrival": 0.16669,
+   "portability": 0.35167
+  },
+  "without model 1": {
+   "arrival": 0.41056,
+   "portability": 0.57069
+  },
+  "without model 2": {
+   "arrival": 0.39938,
+   "portability": 0.54628
+  },
+  "without model 3": {
+   "arrival": 0.44844,
+   "portability": 0.66776
+  },
+  "without model 4": {
+   "arrival": 0.52552,
+   "portability": 0.74324
+  },
+  "without model 5": {
+   "arrival": 0.3893,
+   "portability": 0.67288
+  }
+ },
+ "exam_board_arrival_without_the_2_strongest_and_2_weakest_harnesses": {
+  "about": "Two harnesses share the second last place, so there are two answers.",
+  "values": [
+   0.20793,
+   0.22218
+  ]
+ },
+ "exam_board_arrival_without_the_products_of_the_two_models_from_one_maker": 0.43029,
+ "exam_board_runs_with_an_earlier_try": {
+  "runs": 11509,
+  "share": 0.42188,
+  "least": 0.18065,
+  "most": 0.64355,
+  "cells": 5360,
+  "difference_points": -0.52861,
+  "error_points_tasks": 0.58579
+ },
+ "no_board_of_the_same_kind": {
+  "error_with_the_mean_beta_of_the_other_15_boards": 0.95974,
+  "better_than_no_gain_on": 10,
+  "fixed_beta_error_and_boards_better_than_no_gain": {
+   "0.2": [
+    0.94686,
+    10
+   ],
+   "0.3": [
+    0.95029,
+    9
+   ],
+   "0.4": [
+    0.97372,
+    7
+   ]
+  },
+  "believe_half_of_one_gain_error_on_the_exam_board": 0.81299,
+  "believe_half_of_one_gain_error_on_all_boards": 1.01715
+ },
+ "boards_on_which_the_discount_is_worse_than_no_gain": {
+  "one_known_model": 5,
+  "all_other_models_known": 4,
+  "median_error_with_one_known_model": 0.99788
+ },
+ "HAL_one_effort_level_per_model": {
+  "entries": 54,
+  "models": 26,
+  "arrival_all_entries_and_one_level_per_model": {
+   "scicode": [
+    0.16,
+    0.06
+   ],
+   "gaia": [
+    0.51,
+    0.41
+   ],
+   "taubench_airline": [
+    0.71,
+    0.61
+   ],
+   "corebench_hard": [
+    0.51,
+    0.57
+   ],
+   "onlinemind2web": [
+    -0.09,
+    -0.13
+   ],
+   "scienceagentbench": [
+    0.88,
+    0.86
+   ]
+  }
+ },
+ "Harbor_Index_arrival": {
+  "raw_result_of_the_verifier_used_in_the_paper": -0.16092,
+  "corrected_score_of_the_source": -0.07778
+ },
+ "swaps_that_two_models_share": {
+  "terminal_bench_2": 0.56054,
+  "hal_corebench_hard": -0.27564,
+  "mean_of_16": 0.19553,
+  "below_one_half": 12
+ },
+ "shared_luck_of_runs_with_the_same_number": {
+  "two_models_in_one_harness": 0.0183,
+  "one_model_in_two_harnesses": 0.0186,
+  "arrival_without_products_of_such_runs": 0.454
+ },
+ "arrival_from_numbers_in_other_papers": {
+  "arXiv:2607.14159, transfer table": {
+   "models": 7,
+   "beta": 0.68712,
+   "typical": 11.45575
+  },
+  "arXiv:2611.41619, portability from its shares": {
+   "SWE-bench Verified, all runs": 0.80851,
+   "SWE-bench Verified, crossed part": 0.73684,
+   "Terminal-Bench 2.0, all runs": 0.66667,
+   "Terminal-Bench 2.0, crossed part": 0.55556
+  }
+ }
+}

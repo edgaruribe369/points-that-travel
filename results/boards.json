@@ -1,0 +1,571 @@
+{
+ "about": "Our own derived numbers for 16 public boards. Forecast errors: 1 = as good as expecting no gain. See the paper, appendix B.",
+ "boards": [
+  {
+   "board": "FrontierHarness v1.1 (exam board)",
+   "swaps": 231,
+   "tasks_per_swap": 62.0,
+   "runs_per_task": 4.0,
+   "typical_harness_gain_points": 4.68794,
+   "typical_model_gap_points": 6.07363,
+   "arrival_of_a_harness_gain": 0.43701,
+   "arrival_of_a_model_gap": 0.66459,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     5,
+     22,
+     62
+    ],
+    "arrival_and_95_percent_range": [
+     0.43701,
+     0.24555,
+     0.65429
+    ]
+   },
+   "leave_one_out_error_models": 0.09931,
+   "leave_one_out_error_harnesses": 0.09049,
+   "luck_share_measured": 0.31167,
+   "luck_share_at_most": 0.3509,
+   "portability": 0.63488,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.12599,
+    "discounted": 0.82441
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.70374,
+    "discounted": 0.68148
+   }
+  },
+  {
+   "board": "Terminal-Bench 2.0 (practice board)",
+   "swaps": 19,
+   "tasks_per_swap": 89.0,
+   "runs_per_task": 4.86535,
+   "typical_harness_gain_points": 7.63413,
+   "typical_model_gap_points": 19.66448,
+   "arrival_of_a_harness_gain": 0.37461,
+   "arrival_of_a_model_gap": 0.90508,
+   "largest_complete_part": null,
+   "leave_one_out_error_models": 0.21405,
+   "leave_one_out_error_harnesses": 0.21192,
+   "luck_share_measured": 0.06615,
+   "luck_share_at_most": 0.09866,
+   "portability": 0.40114,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.37998,
+    "discounted": 0.90822
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.8802,
+    "discounted": 0.81367
+   }
+  },
+  {
+   "board": "HarnessTax, 60 tasks",
+   "swaps": 3,
+   "tasks_per_swap": 60.0,
+   "runs_per_task": 3.0,
+   "typical_harness_gain_points": 2.83279,
+   "typical_model_gap_points": 17.96354,
+   "arrival_of_a_harness_gain": -0.12042,
+   "arrival_of_a_model_gap": 0.97214,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     8,
+     3,
+     60
+    ],
+    "arrival_and_95_percent_range": [
+     -0.12042,
+     -0.13816,
+     0.36135
+    ]
+   },
+   "leave_one_out_error_models": 0.05112,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": 0.69872,
+   "luck_share_at_most": 0.90692,
+   "portability": -0.3997,
+   "forecast_error_one_known_model": {
+    "full_gain": 2.24084,
+    "discounted": 1.0
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.28048,
+    "discounted": 1.0
+   }
+  },
+  {
+   "board": "HarnessTax, Terminal-Bench 4",
+   "swaps": 3,
+   "tasks_per_swap": 59.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 7.02762,
+   "typical_model_gap_points": 28.40985,
+   "arrival_of_a_harness_gain": 0.04735,
+   "arrival_of_a_model_gap": 0.94697,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     8,
+     3,
+     57
+    ],
+    "arrival_and_95_percent_range": [
+     0.05929,
+     -0.09443,
+     0.87934
+    ]
+   },
+   "leave_one_out_error_models": 0.1668,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.69916,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.90529,
+    "discounted": 1.01682
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.08874,
+    "discounted": 1.07337
+   }
+  },
+  {
+   "board": "HarnessTax, science",
+   "swaps": 3,
+   "tasks_per_swap": 69.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 6.24292,
+   "typical_model_gap_points": 29.48423,
+   "arrival_of_a_harness_gain": -0.17006,
+   "arrival_of_a_model_gap": 0.9485,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     6,
+     3,
+     69
+    ],
+    "arrival_and_95_percent_range": [
+     -0.17006,
+     -0.1944,
+     0.40243
+    ]
+   },
+   "leave_one_out_error_models": 0.23675,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.74286,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 2.34012,
+    "discounted": 1.01516
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.40407,
+    "discounted": 1.05931
+   }
+  },
+  {
+   "board": "Right Fit",
+   "swaps": 6,
+   "tasks_per_swap": 282.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 5.22373,
+   "typical_model_gap_points": 9.29085,
+   "arrival_of_a_harness_gain": 0.13418,
+   "arrival_of_a_model_gap": 0.7263,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     5,
+     4,
+     282
+    ],
+    "arrival_and_95_percent_range": [
+     0.13418,
+     -0.13722,
+     0.83019
+    ]
+   },
+   "leave_one_out_error_models": 0.11318,
+   "leave_one_out_error_harnesses": 0.41193,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.2394,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.73164,
+    "discounted": 0.99575
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.08228,
+    "discounted": 0.98033
+   }
+  },
+  {
+   "board": "Harness Buy, 45 hard tasks",
+   "swaps": 3,
+   "tasks_per_swap": 45.0,
+   "runs_per_task": 1.86138,
+   "typical_harness_gain_points": 5.95342,
+   "typical_model_gap_points": 25.00349,
+   "arrival_of_a_harness_gain": -0.12532,
+   "arrival_of_a_model_gap": 0.9362,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     7,
+     3,
+     45
+    ],
+    "arrival_and_95_percent_range": [
+     -0.12532,
+     -0.15832,
+     0.52344
+    ]
+   },
+   "leave_one_out_error_models": 0.31723,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": 0.46961,
+   "luck_share_at_most": 0.55162,
+   "portability": -0.23628,
+   "forecast_error_one_known_model": {
+    "full_gain": 2.25065,
+    "discounted": 1.04641
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.31288,
+    "discounted": 1.14102
+   }
+  },
+  {
+   "board": "Harness Buy, 447 tasks",
+   "swaps": 3,
+   "tasks_per_swap": 395.33333,
+   "runs_per_task": 1.33355,
+   "typical_harness_gain_points": 3.91717,
+   "typical_model_gap_points": 14.92436,
+   "arrival_of_a_harness_gain": 0.19894,
+   "arrival_of_a_model_gap": 0.94181,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     4,
+     3,
+     390
+    ],
+    "arrival_and_95_percent_range": [
+     0.18484,
+     -0.22599,
+     0.94872
+    ]
+   },
+   "leave_one_out_error_models": 0.34108,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.17621,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.60212,
+    "discounted": 1.10377
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.06808,
+    "discounted": 1.1679
+   }
+  },
+  {
+   "board": "Pairing",
+   "swaps": 15,
+   "tasks_per_swap": 100.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 22.17005,
+   "typical_model_gap_points": 17.26589,
+   "arrival_of_a_harness_gain": 0.43146,
+   "arrival_of_a_model_gap": 0.06262,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     3,
+     6,
+     100
+    ],
+    "arrival_and_95_percent_range": [
+     0.43146,
+     -0.08166,
+     0.87336
+    ]
+   },
+   "leave_one_out_error_models": null,
+   "leave_one_out_error_harnesses": 0.23622,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.05214,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.13708,
+    "discounted": 0.81989
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.85281,
+    "discounted": 0.74656
+   }
+  },
+  {
+   "board": "Harbor Index",
+   "swaps": 1,
+   "tasks_per_swap": 77.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 2.64338,
+   "typical_model_gap_points": 6.48257,
+   "arrival_of_a_harness_gain": -0.16092,
+   "arrival_of_a_model_gap": 0.84057,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     7,
+     2,
+     77
+    ],
+    "arrival_and_95_percent_range": [
+     -0.16092,
+     -0.16601,
+     0.79311
+    ]
+   },
+   "leave_one_out_error_models": 0.07434,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 1.0,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 2.32184,
+    "discounted": 1.0
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.35441,
+    "discounted": 1.0
+   }
+  },
+  {
+   "board": "HAL SciCode",
+   "swaps": 3,
+   "tasks_per_swap": 63.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 2.99196,
+   "typical_model_gap_points": 3.74207,
+   "arrival_of_a_harness_gain": 0.16149,
+   "arrival_of_a_model_gap": 0.48373,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     10,
+     3,
+     62
+    ],
+    "arrival_and_95_percent_range": [
+     0.15933,
+     -0.03789,
+     0.91883
+    ]
+   },
+   "leave_one_out_error_models": 0.20032,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.84632,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 1.67701,
+    "discounted": 1.01258
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.93167,
+    "discounted": 0.96175
+   }
+  },
+  {
+   "board": "HAL GAIA",
+   "swaps": 1,
+   "tasks_per_swap": 161.0,
+   "runs_per_task": 1.07692,
+   "typical_harness_gain_points": 23.79657,
+   "typical_model_gap_points": 19.91673,
+   "arrival_of_a_harness_gain": 0.51453,
+   "arrival_of_a_model_gap": 0.31587,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     13,
+     2,
+     161
+    ],
+    "arrival_and_95_percent_range": [
+     0.51453,
+     0.08803,
+     0.9991
+    ]
+   },
+   "leave_one_out_error_models": 0.13761,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.03533,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 0.97095,
+    "discounted": 0.77034
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.52593,
+    "discounted": 0.53267
+   }
+  },
+  {
+   "board": "HAL tau-bench airline",
+   "swaps": 3,
+   "tasks_per_swap": 50.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 20.66005,
+   "typical_model_gap_points": 15.94381,
+   "arrival_of_a_harness_gain": 0.70678,
+   "arrival_of_a_model_gap": 0.53951,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     13,
+     2,
+     50
+    ],
+    "arrival_and_95_percent_range": [
+     0.79808,
+     0.34976,
+     0.99975
+    ]
+   },
+   "leave_one_out_error_models": 0.15083,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.15963,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 0.5188,
+    "discounted": 0.48542
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.29507,
+    "discounted": 0.30003
+   }
+  },
+  {
+   "board": "HAL CORE-Bench hard",
+   "swaps": 1,
+   "tasks_per_swap": 45.0,
+   "runs_per_task": 1.2,
+   "typical_harness_gain_points": 11.50148,
+   "typical_model_gap_points": 18.6673,
+   "arrival_of_a_harness_gain": 0.50736,
+   "arrival_of_a_model_gap": 0.80862,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     20,
+     2,
+     45
+    ],
+    "arrival_and_95_percent_range": [
+     0.50736,
+     0.11689,
+     0.99907
+    ]
+   },
+   "leave_one_out_error_models": 0.12517,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.40047,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 0.98529,
+    "discounted": 0.76565
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.51857,
+    "discounted": 0.52147
+   }
+  },
+  {
+   "board": "HAL Online-Mind2Web",
+   "swaps": 1,
+   "tasks_per_swap": 300.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 8.77053,
+   "typical_model_gap_points": 9.46475,
+   "arrival_of_a_harness_gain": -0.08914,
+   "arrival_of_a_model_gap": 0.06477,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     10,
+     2,
+     300
+    ],
+    "arrival_and_95_percent_range": [
+     -0.08914,
+     -0.10801,
+     0.94562
+    ]
+   },
+   "leave_one_out_error_models": 0.10053,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.11822,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 2.17828,
+    "discounted": 1.0
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 1.21015,
+    "discounted": 1.0
+   }
+  },
+  {
+   "board": "HAL ScienceAgentBench",
+   "swaps": 1,
+   "tasks_per_swap": 102.0,
+   "runs_per_task": 1.0,
+   "typical_harness_gain_points": 12.414,
+   "typical_model_gap_points": 9.58247,
+   "arrival_of_a_harness_gain": 0.87775,
+   "arrival_of_a_model_gap": 0.79484,
+   "largest_complete_part": {
+    "models_harnesses_tasks": [
+     6,
+     2,
+     102
+    ],
+    "arrival_and_95_percent_range": [
+     0.87775,
+     0.36205,
+     0.99985
+    ]
+   },
+   "leave_one_out_error_models": 0.06911,
+   "leave_one_out_error_harnesses": null,
+   "luck_share_measured": null,
+   "luck_share_at_most": 0.12871,
+   "portability": null,
+   "forecast_error_one_known_model": {
+    "full_gain": 0.24449,
+    "discounted": 0.24083
+   },
+   "forecast_error_all_other_models": {
+    "full_average": 0.14669,
+    "discounted": 0.14891
+   }
+  }
+ ],
+ "all": {
+  "n": 16,
+  "mean": 0.23285,
+  "median": 0.18022,
+  "below_half": 12,
+  "not_positive": 5,
+  "full_worse": 12,
+  "mean_err": [
+   1.53815,
+   0.87533,
+   0.91599,
+   0.82053
+  ],
+  "big": 5,
+  "big_mean": 0.60757,
+  "small_mean": 0.06252
+ }
+}

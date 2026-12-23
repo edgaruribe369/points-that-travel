@@ -1,0 +1,9 @@
+points-that-travel
+Copyright 2026 Edgar Uribe
+https://github.com/edgaruribe369/points-that-travel
+
+The programs are licensed under the Apache License, Version 2.0 (see the file LICENSE).
+The texts, figures, papers and result files are licensed under the Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+Exception: in results/reruns_four_lists.json and results/after_the_exam.json, the numbers for ArXivMath are derived from data of MathArena and are licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+The numbers for Right Fit are our own summary statistics of data under CC BY-NC 4.0. The data themselves are not here.
+The tables in data/ and example/one_run_per_task.csv come from other people's work and keep the licenses of their sources, see data/SOURCES.md.

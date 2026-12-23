@@ -1,0 +1,81 @@
+{
+ "about": "How often two single runs on the same task end differently, and who is behind it (paper, table 1).",
+ "FrontierHarness v1.1 (exam board)": {
+  "again": 0.16987,
+  "other_harness": 0.19537,
+  "other_model": 0.22887,
+  "both": 0.24249,
+  "model": 0.19432,
+  "harness": 0.05618,
+  "pair": 0.04898,
+  "luck": 0.70052,
+  "err": {
+   "again": 0.01776,
+   "other_harness": 0.01972,
+   "other_model": 0.02424,
+   "both": 0.02525,
+   "model": 0.03015,
+   "harness": 0.01751,
+   "pair": 0.01745,
+   "luck": 0.03986
+  },
+  "score": {
+   "model": 0.52731,
+   "harness": 0.20657,
+   "pair": 0.1188,
+   "luck": 0.14732
+  }
+ },
+ "Terminal-Bench 2.0 (practice board)": {
+  "again": 0.16025,
+  "other_harness": 0.21408,
+  "other_model": 0.27284,
+  "both": 0.29198,
+  "model": 0.2668,
+  "harness": 0.06557,
+  "pair": 0.11878,
+  "luck": 0.54886,
+  "err": {
+   "again": 0.00809,
+   "other_harness": 0.01079,
+   "other_model": 0.02209,
+   "both": 0.02207,
+   "model": 0.04668,
+   "harness": 0.01713,
+   "pair": 0.01646,
+   "luck": 0.03419
+  },
+  "score": {
+   "model": 0.84789,
+   "harness": 0.07733,
+   "pair": 0.06595,
+   "luck": 0.00883
+  }
+ },
+ "HarnessTax, 60 tasks": {
+  "again": 0.10093,
+  "other_harness": 0.11173,
+  "other_model": 0.24425,
+  "both": 0.24449,
+  "model": 0.54301,
+  "harness": 0.00099,
+  "pair": 0.04319,
+  "luck": 0.4128,
+  "err": {
+   "again": 0.01244,
+   "other_harness": 0.01291,
+   "other_model": 0.03223,
+   "both": 0.03268,
+   "model": 0.05971,
+   "harness": 0.00648,
+   "pair": 0.0222,
+   "luck": 0.05069
+  },
+  "score": {
+   "model": 0.97506,
+   "harness": -0.003,
+   "pair": 0.01052,
+   "luck": 0.01743
+  }
+ }
+}

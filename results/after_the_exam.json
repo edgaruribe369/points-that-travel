@@ -1,0 +1,159 @@
+{
+ "about": "Looked at after the exam (paper, sections 3, 6.3 and 7). Places: longest chain of systems in which each is clearly better than the next, all pairs at once, 95 percent. Saved: against reruns spread evenly, negative = loss. Numbers for ArXivMath are under CC BY-SA 4.0, like the data they come from.",
+ "four_lists": {
+  "SWE-rebench, Python": {
+   "systems": 28,
+   "tasks": 110,
+   "places_after_one_run": 2.0,
+   "places_after_all_runs": 3,
+   "places_after_endless_runs": 5,
+   "runs_saved_on_the_whole_list_percent": {
+    "+0.5": 30,
+    "+1.0": 8
+   },
+   "pairs_of_the_best_ten_at_least_one_task_apart": 39,
+   "wrong_leader_with_plain_averages": 0,
+   "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
+    "two_runs": 0.78028,
+    "three_runs": 0.69785
+   }
+  },
+  "SWE-rebench, five languages": {
+   "systems": 16,
+   "tasks": 111,
+   "places_after_one_run": 3.0,
+   "places_after_all_runs": 4,
+   "places_after_endless_runs": 5,
+   "runs_saved_on_the_whole_list_percent": {
+    "+0.5": 25,
+    "+1.0": 8
+   },
+   "pairs_of_the_best_ten_at_least_one_task_apart": 41,
+   "wrong_leader_with_plain_averages": 1,
+   "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
+    "two_runs": 0.78986,
+    "three_runs": 0.71811
+   }
+  },
+  "Terminal-Bench 2.0": {
+   "systems": 63,
+   "tasks": 89,
+   "places_after_one_run": 4.0,
+   "places_after_all_runs": 6,
+   "places_after_endless_runs": 9,
+   "runs_saved_on_the_whole_list_percent": {
+    "+0.5": 10,
+    "+1.0": -14
+   },
+   "pairs_of_the_best_ten_at_least_one_task_apart": 43,
+   "wrong_leader_with_plain_averages": 1,
+   "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
+    "two_runs": 0.81978,
+    "three_runs": 0.7538
+   }
+  },
+  "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)": {
+   "systems": 14,
+   "tasks": 62,
+   "places_after_one_run": 2.5,
+   "places_after_all_runs": 3,
+   "places_after_endless_runs": 4,
+   "runs_saved_on_the_whole_list_percent": {
+    "+0.5": 33,
+    "+1.0": 19
+   },
+   "pairs_of_the_best_ten_at_least_one_task_apart": 41,
+   "wrong_leader_with_plain_averages": 0,
+   "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
+    "two_runs": 0.85114
+   }
+  }
+ },
+ "saved_at_real_prices_best_ten": [
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "output_tokens",
+   "extra_runs": 0.5,
+   "saved_percent": -2
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "output_tokens",
+   "extra_runs": 1.0,
+   "saved_percent": -25
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "duration_seconds",
+   "extra_runs": 0.5,
+   "saved_percent": 27
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "duration_seconds",
+   "extra_runs": 1.0,
+   "saved_percent": 14
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "cost_cents",
+   "extra_runs": 0.5,
+   "saved_percent": -4
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "counted_in": "cost_cents",
+   "extra_runs": 1.0,
+   "saved_percent": -25
+  },
+  {
+   "list": "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)",
+   "counted_in": "output_tokens",
+   "extra_runs": 0.5,
+   "saved_percent": 27
+  },
+  {
+   "list": "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)",
+   "counted_in": "output_tokens",
+   "extra_runs": 1.0,
+   "saved_percent": 16
+  },
+  {
+   "list": "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)",
+   "counted_in": "cost",
+   "extra_runs": 0.5,
+   "saved_percent": 27
+  },
+  {
+   "list": "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)",
+   "counted_in": "cost",
+   "extra_runs": 1.0,
+   "saved_percent": 16
+  }
+ ],
+ "built_in_check_rings_percent_of_simulated_cases": {
+  "nothing changed": 5.2,
+  "both systems changed": 4.7,
+  "one system changed": 10.3
+ },
+ "ratio_of_two_unbiased_estimates_1000_simulated_boards": [
+  {
+   "runs": 1,
+   "truth": 0.22584,
+   "mean": 0.22506,
+   "se": 0.00235,
+   "spread": 0.07425,
+   "common": 1.00851,
+   "seen": 1.00633
+  },
+  {
+   "runs": 4,
+   "truth": 0.35421,
+   "mean": 0.35566,
+   "se": 0.00155,
+   "spread": 0.04902,
+   "common": 1.00315,
+   "seen": 0.99864
+  }
+ ]
+}

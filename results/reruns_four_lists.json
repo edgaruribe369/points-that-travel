@@ -1,0 +1,539 @@
+{
+ "about": "Which reruns may count? 'slope' = size of the estimated gaps over the size of the gaps in unseen runs (1 = right).",
+ "lists": [
+  {
+   "list": "SWE-rebench, Python",
+   "systems": 28,
+   "tasks": 110,
+   "runs": 5,
+   "solved by the first ten": 0.58127,
+   "A luck's share of the paired spread, first ten | all": [
+    0.62014,
+    0.61503
+   ],
+   "A real moves between runs over the paired forecast, first ten | all": [
+    0.66407,
+    0.54356
+   ],
+   "A score moves between runs over independent luck (1 = tasks don't share luck), systems": [
+    0.89273,
+    28.0
+   ],
+   "A next gap inside the forecast 95% band, first ten | all": [
+    0.97778,
+    0.99193
+   ],
+   "R second chance for failures adds points: mean of the first ten, least, most": [
+    6.34545,
+    3.90909,
+    9.0
+   ],
+   "slope, 2 runs, corrected (spread)": [
+    1.004,
+    0.00754
+   ],
+   "slope, 2 runs, plain average (spread)": [
+    0.82448,
+    0.01301
+   ],
+   "slope, 2 runs, new runs only (spread)": [
+    0.64631,
+    0.0241
+   ],
+   "slope, 2 runs, others choose (spread)": [
+    1.00258,
+    0.00938
+   ],
+   "Y 2 runs: price first ten | all": [
+    0.20465,
+    0.24442
+   ],
+   "Y 2 runs: luck left, own forecast, first ten | all": [
+    0.88379,
+    0.88607
+   ],
+   "Y 2 runs: luck left, measured on unseen runs, first ten | all": [
+    1.0243,
+    0.69908
+   ],
+   "Y 2 runs: even reruns would leave at that price, first ten": 0.89768,
+   "Y 2 runs: built-in drift alarm rings": 0.05929,
+   "slope, 3 runs, corrected (spread)": [
+    1.00531,
+    0.01202
+   ],
+   "slope, 3 runs, plain average (spread)": [
+    0.764,
+    0.01878
+   ],
+   "slope, 3 runs, new runs only (spread)": [
+    0.64401,
+    0.02573
+   ],
+   "slope, 3 runs, others choose (spread)": [
+    1.00034,
+    0.01562
+   ],
+   "Y 3 runs: price first ten | all": [
+    0.40929,
+    0.48884
+   ],
+   "Y 3 runs: luck left, own forecast, first ten | all": [
+    0.80586,
+    0.80004
+   ],
+   "Y 3 runs: luck left, measured on unseen runs, first ten | all": [
+    0.93868,
+    0.60299
+   ],
+   "Y 3 runs: even reruns would leave at that price, first ten": 0.79535,
+   "Y 3 runs: built-in drift alarm rings": 0.03122,
+   "G +0.5 runs: luck left, first ten | all": [
+    0.59155,
+    0.64091
+   ],
+   "G +0.5 runs: forecast from one run, first ten | all": [
+    0.5986,
+    0.59853
+   ],
+   "G +0.5 runs: even reruns leave; and need for the same, first ten": [
+    0.75,
+    0.81691
+   ],
+   "G +1.0 runs: luck left, first ten | all": [
+    0.43768,
+    0.48498
+   ],
+   "G +1.0 runs: forecast from one run, first ten | all": [
+    0.4394,
+    0.43906
+   ],
+   "G +1.0 runs: even reruns leave; and need for the same, first ten": [
+    0.5,
+    1.37393
+   ],
+   "P share of tasks on which the first ten are split in one run": 0.55273,
+   "P places, one run, same tasks, one by one": 2.0,
+   "P places, one run, new tasks, one by one": 2.0,
+   "P places, disputes x5, same tasks, one by one": 3.4,
+   "P places, disputes x5, new tasks, one by one": 2.6,
+   "P places, all x5, same tasks, one by one": 4.0,
+   "P places, all x5, new tasks, one by one": 3.0,
+   "P places, endless runs, new tasks, one by one": 3.0,
+   "P places, one run, same tasks, strict": 1.2,
+   "P places, one run, new tasks, strict": 1.4,
+   "P places, disputes x5, same tasks, strict": 2.0,
+   "P places, disputes x5, new tasks, strict": 1.8,
+   "P places, all x5, same tasks, strict": 2.0,
+   "P places, all x5, new tasks, strict": 2.0,
+   "P places, endless runs, new tasks, strict": 2.0,
+   "S neighbors swap in the next run: forecast, actual (first ten)": [
+    0.42014,
+    0.42222
+   ],
+   "S same, all": [
+    0.42756,
+    0.4287
+   ],
+   "S the first of one run is first again in the next": 0.275,
+   "L lead of the first over places 2 to 5 in tasks: one run, corrected x3, unseen runs": [
+    3.15,
+    2.4049,
+    1.95
+   ]
+  },
+  {
+   "list": "SWE-rebench, five languages",
+   "systems": 16,
+   "tasks": 111,
+   "runs": 5,
+   "solved by the first ten": 0.59099,
+   "A luck's share of the paired spread, first ten | all": [
+    0.65797,
+    0.57356
+   ],
+   "A real moves between runs over the paired forecast, first ten | all": [
+    0.69605,
+    0.53495
+   ],
+   "A score moves between runs over independent luck (1 = tasks don't share luck), systems": [
+    0.94676,
+    16.0
+   ],
+   "A next gap inside the forecast 95% band, first ten | all": [
+    0.97889,
+    0.98792
+   ],
+   "R second chance for failures adds points: mean of the first ten, least, most": [
+    8.18018,
+    5.40541,
+    12.43243
+   ],
+   "slope, 2 runs, corrected (spread)": [
+    1.00255,
+    0.00361
+   ],
+   "slope, 2 runs, plain average (spread)": [
+    0.82572,
+    0.01091
+   ],
+   "slope, 2 runs, new runs only (spread)": [
+    0.64844,
+    0.02173
+   ],
+   "slope, 2 runs, others choose (spread)": [
+    0.99975,
+    0.00654
+   ],
+   "Y 2 runs: price first ten | all": [
+    0.24865,
+    0.30865
+   ],
+   "Y 2 runs: luck left, own forecast, first ten | all": [
+    0.87494,
+    0.9017
+   ],
+   "Y 2 runs: luck left, measured on unseen runs, first ten | all": [
+    0.73827,
+    0.65199
+   ],
+   "Y 2 runs: even reruns would leave at that price, first ten": 0.87568,
+   "Y 2 runs: built-in drift alarm rings": 0.128,
+   "slope, 3 runs, corrected (spread)": [
+    1.00333,
+    0.00564
+   ],
+   "slope, 3 runs, plain average (spread)": [
+    0.77369,
+    0.01337
+   ],
+   "slope, 3 runs, new runs only (spread)": [
+    0.65827,
+    0.01971
+   ],
+   "slope, 3 runs, others choose (spread)": [
+    1.00445,
+    0.00889
+   ],
+   "Y 3 runs: price first ten | all": [
+    0.4973,
+    0.6173
+   ],
+   "Y 3 runs: luck left, own forecast, first ten | all": [
+    0.78139,
+    0.80104
+   ],
+   "Y 3 runs: luck left, measured on unseen runs, first ten | all": [
+    0.68571,
+    0.62264
+   ],
+   "Y 3 runs: even reruns would leave at that price, first ten": 0.75135,
+   "Y 3 runs: built-in drift alarm rings": 0.0582,
+   "G +0.5 runs: luck left, first ten | all": [
+    0.64559,
+    0.66622
+   ],
+   "G +0.5 runs: forecast from one run, first ten | all": [
+    0.64098,
+    0.64013
+   ],
+   "G +0.5 runs: even reruns leave; and need for the same, first ten": [
+    0.75,
+    0.70881
+   ],
+   "G +1.0 runs: luck left, first ten | all": [
+    0.4736,
+    0.48475
+   ],
+   "G +1.0 runs: forecast from one run, first ten | all": [
+    0.47072,
+    0.4703
+   ],
+   "G +1.0 runs: even reruns leave; and need for the same, first ten": [
+    0.5,
+    1.15837
+   ],
+   "P share of tasks on which the first ten are split in one run": 0.66306,
+   "P places, one run, same tasks, one by one": 2.4,
+   "P places, one run, new tasks, one by one": 2.4,
+   "P places, disputes x5, same tasks, one by one": 4.0,
+   "P places, disputes x5, new tasks, one by one": 3.0,
+   "P places, all x5, same tasks, one by one": 5.0,
+   "P places, all x5, new tasks, one by one": 3.0,
+   "P places, endless runs, new tasks, one by one": 3.0,
+   "P places, one run, same tasks, strict": 2.0,
+   "P places, one run, new tasks, strict": 2.0,
+   "P places, disputes x5, same tasks, strict": 3.0,
+   "P places, disputes x5, new tasks, strict": 2.0,
+   "P places, all x5, same tasks, strict": 3.0,
+   "P places, all x5, new tasks, strict": 2.0,
+   "P places, endless runs, new tasks, strict": 3.0,
+   "S neighbors swap in the next run: forecast, actual (first ten)": [
+    0.37855,
+    0.41944
+   ],
+   "S same, all": [
+    0.33282,
+    0.31
+   ],
+   "S the first of one run is first again in the next": 0.1,
+   "L lead of the first over places 2 to 5 in tasks: one run, corrected x3, unseen runs": [
+    4.8,
+    3.19606,
+    -1.3
+   ]
+  },
+  {
+   "list": "Terminal-Bench 2.0",
+   "systems": 63,
+   "tasks": 89,
+   "runs": 5,
+   "solved by the first ten": 0.70764,
+   "A luck's share of the paired spread, first ten | all": [
+    0.5925,
+    0.47067
+   ],
+   "A real moves between runs over the paired forecast, first ten | all": [
+    0.47487,
+    0.47307
+   ],
+   "A score moves between runs over independent luck (1 = tasks don't share luck), systems": [
+    1.03683,
+    63.0
+   ],
+   "A next gap inside the forecast 95% band, first ten | all": [
+    0.99333,
+    0.99032
+   ],
+   "R second chance for failures adds points: mean of the first ten, least, most": [
+    6.74157,
+    3.82022,
+    8.53933
+   ],
+   "slope, 2 runs, corrected (spread)": [
+    1.00044,
+    0.00117
+   ],
+   "slope, 2 runs, plain average (spread)": [
+    0.87038,
+    0.00505
+   ],
+   "slope, 2 runs, new runs only (spread)": [
+    0.74021,
+    0.01003
+   ],
+   "slope, 2 runs, others choose (spread)": [
+    1.00295,
+    0.00202
+   ],
+   "Y 2 runs: price first ten | all": [
+    0.22757,
+    0.34444
+   ],
+   "Y 2 runs: luck left, own forecast, first ten | all": [
+    0.90815,
+    0.89895
+   ],
+   "Y 2 runs: luck left, measured on unseen runs, first ten | all": [
+    0.71004,
+    0.87702
+   ],
+   "Y 2 runs: even reruns would leave at that price, first ten": 0.88622,
+   "Y 2 runs: built-in drift alarm rings": 0.11695,
+   "slope, 3 runs, corrected (spread)": [
+    1.00067,
+    0.00185
+   ],
+   "slope, 3 runs, plain average (spread)": [
+    0.82673,
+    0.00661
+   ],
+   "slope, 3 runs, new runs only (spread)": [
+    0.73968,
+    0.00975
+   ],
+   "slope, 3 runs, others choose (spread)": [
+    1.00294,
+    0.00275
+   ],
+   "Y 3 runs: price first ten | all": [
+    0.45513,
+    0.68888
+   ],
+   "Y 3 runs: luck left, own forecast, first ten | all": [
+    0.80979,
+    0.81963
+   ],
+   "Y 3 runs: luck left, measured on unseen runs, first ten | all": [
+    0.66196,
+    0.80858
+   ],
+   "Y 3 runs: even reruns would leave at that price, first ten": 0.77243,
+   "Y 3 runs: built-in drift alarm rings": 0.04545,
+   "G +0.5 runs: luck left, first ten | all": [
+    0.6275,
+    0.72275
+   ],
+   "G +0.5 runs: forecast from one run, first ten | all": [
+    0.61153,
+    0.6114
+   ],
+   "G +0.5 runs: even reruns leave; and need for the same, first ten": [
+    0.75,
+    0.745
+   ],
+   "G +1.0 runs: luck left, first ten | all": [
+    0.45978,
+    0.56007
+   ],
+   "G +1.0 runs: forecast from one run, first ten | all": [
+    0.44608,
+    0.44551
+   ],
+   "G +1.0 runs: even reruns leave; and need for the same, first ten": [
+    0.5,
+    1.24133
+   ],
+   "P share of tasks on which the first ten are split in one run": 0.61573,
+   "P places, one run, same tasks, one by one": 2.0,
+   "P places, one run, new tasks, one by one": 2.0,
+   "P places, disputes x5, same tasks, one by one": 3.2,
+   "P places, disputes x5, new tasks, one by one": 2.4,
+   "P places, all x5, same tasks, one by one": 4.0,
+   "P places, all x5, new tasks, one by one": 3.0,
+   "P places, endless runs, new tasks, one by one": 3.0,
+   "P places, one run, same tasks, strict": 1.2,
+   "P places, one run, new tasks, strict": 1.2,
+   "P places, disputes x5, same tasks, strict": 2.6,
+   "P places, disputes x5, new tasks, strict": 2.0,
+   "P places, all x5, same tasks, strict": 3.0,
+   "P places, all x5, new tasks, strict": 2.0,
+   "P places, endless runs, new tasks, strict": 2.0,
+   "S neighbors swap in the next run: forecast, actual (first ten)": [
+    0.42095,
+    0.39167
+   ],
+   "S same, all": [
+    0.43026,
+    0.39677
+   ],
+   "S the first of one run is first again in the next": 0.6,
+   "L lead of the first over places 2 to 5 in tasks: one run, corrected x3, unseen runs": [
+    4.8,
+    5.28065,
+    3.425
+   ]
+  },
+  {
+   "list": "ArXivMath, February and March 2026 (derived from data under CC BY-SA 4.0, these numbers have the same license)",
+   "systems": 14,
+   "tasks": 62,
+   "runs": 4,
+   "solved by the first ten": 0.5625,
+   "A luck's share of the paired spread, first ten | all": [
+    0.58643,
+    0.60179
+   ],
+   "A real moves between runs over the paired forecast, first ten | all": [
+    1.1857,
+    1.04993
+   ],
+   "A score moves between runs over independent luck (1 = tasks don't share luck), systems": [
+    1.59053,
+    14.0
+   ],
+   "A next gap inside the forecast 95% band, first ten | all": [
+    0.91481,
+    0.93498
+   ],
+   "R second chance for failures adds points: mean of the first ten, least, most": [
+    7.4328,
+    4.97312,
+    11.96237
+   ],
+   "slope, 2 runs, corrected (spread)": [
+    0.99793,
+    0.02285
+   ],
+   "slope, 2 runs, plain average (spread)": [
+    0.85655,
+    0.02344
+   ],
+   "slope, 2 runs, new runs only (spread)": [
+    0.7169,
+    0.03401
+   ],
+   "slope, 2 runs, others choose (spread)": [
+    0.98942,
+    0.02487
+   ],
+   "Y 2 runs: price first ten | all": [
+    0.25349,
+    0.24792
+   ],
+   "Y 2 runs: luck left, own forecast, first ten | all": [
+    0.85835,
+    0.85685
+   ],
+   "Y 2 runs: luck left, measured on unseen runs, first ten | all": [
+    2.24292,
+    1.86694
+   ],
+   "Y 2 runs: even reruns would leave at that price, first ten": 0.87325,
+   "Y 2 runs: built-in drift alarm rings": 0.0,
+   "G +0.5 runs: luck left, first ten | all": [
+    0.6137,
+    0.62629
+   ],
+   "G +0.5 runs: forecast from one run, first ten | all": [
+    0.61372,
+    0.61348
+   ],
+   "G +0.5 runs: even reruns leave; and need for the same, first ten": [
+    0.75,
+    0.7726
+   ],
+   "G +1.0 runs: luck left, first ten | all": [
+    0.44545,
+    0.45983
+   ],
+   "G +1.0 runs: forecast from one run, first ten | all": [
+    0.45028,
+    0.45019
+   ],
+   "G +1.0 runs: even reruns leave; and need for the same, first ten": [
+    0.5,
+    1.32731
+   ],
+   "P share of tasks on which the first ten are split in one run": 0.62903,
+   "P places, one run, same tasks, one by one": 3.0,
+   "P places, one run, new tasks, one by one": 3.0,
+   "P places, disputes x4, same tasks, one by one": 4.0,
+   "P places, disputes x4, new tasks, one by one": 3.5,
+   "P places, all x4, same tasks, one by one": 4.0,
+   "P places, all x4, new tasks, one by one": 4.0,
+   "P places, endless runs, new tasks, one by one": 4.0,
+   "P places, one run, same tasks, strict": 2.0,
+   "P places, one run, new tasks, strict": 2.0,
+   "P places, disputes x4, same tasks, strict": 3.75,
+   "P places, disputes x4, new tasks, strict": 2.0,
+   "P places, all x4, same tasks, strict": 4.0,
+   "P places, all x4, new tasks, strict": 2.0,
+   "P places, endless runs, new tasks, strict": 2.0,
+   "S neighbors swap in the next run: forecast, actual (first ten)": [
+    0.36399,
+    0.39352
+   ],
+   "S same, all": [
+    0.36258,
+    0.40385
+   ],
+   "S the first of one run is first again in the next": 0.625,
+   "L lead of the first over places 2 to 5 in tasks: one run, corrected x3, unseen runs": [
+    8.875,
+    7.77665,
+    6.625
+   ]
+  }
+ ]
+}
