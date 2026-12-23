@@ -187,10 +187,15 @@ def board(passes, runs):
 
 
 @functools.lru_cache(maxsize=None)
+def said(key):
+    """what the tool prints about a public board"""
+    with np.load(os.path.join(TOP, "data", "boards.npz")) as Z:
+        return board(Z[key + "_passes"], Z[key + "_runs"])
+
+
 def advice(key):
     """beta, and how much of the gain of 1, 2, 4 and 8 models the tool tells its user to believe"""
-    with np.load(os.path.join(TOP, "data", "boards.npz")) as Z:
-        s = board(Z[key + "_passes"], Z[key + "_runs"])
+    s = said(key)
     return float(re.search(r"beta = (-?[\d.]+)", s)[1]), [float(x) for x in re.findall(r"believe (\S+) of it", s)]
 
 
@@ -218,6 +223,14 @@ def test_advice_on_all_boards_is_that_of_the_paper():
     for key, name in BOARDS.items():
         beta, believe = advice(key)
         assert abs(beta - paper[name]) < 0.0051 and np.allclose(believe, [P.forecast(paper[name], J)[0] for J in (1, 2, 4, 8)], atol=0.0051), (name, beta, believe)
+
+
+def test_luck_on_all_boards_is_that_of_the_paper():
+    """The paper once left out the places that were run only once, and had 0.47 for a board on which the tool said 0.53."""
+    with open(os.path.join(TOP, "results", "boards.json")) as f:
+        paper = {x["board"]: x["luck_share_measured"] for x in json.load(f)["boards"]}
+    found = {key: float(re.search(r"[Ll]uck is (\d\.\d\d) of a seen", said(key))[1]) for key, name in BOARDS.items() if paper[name] is not None}
+    assert len(found) == 3 and all(abs(v - paper[BOARDS[key]]) < 0.0051 for key, v in found.items()), found
 
 
 def test_nobody_is_told_to_believe_more_than_the_gain():
@@ -248,6 +261,18 @@ def test_repeats_by_lot_show_the_luck():
     twice = np.full(p.shape, 2.0)
     passes = rng.binomial(2, p).astype(float)
     assert abs(P.luck_from_repeats(passes, twice)[1] - P.arrival(passes, twice)["luck_share"]) < 1e-12          # everything repeated: the same number as before
+
+
+def test_places_that_were_run_once_have_luck_too():
+    """60 of 800 places run once, the others three times: the luck comes out right on average. Without these 60 it was too small by an eighth."""
+    p, found, truth = rng.random((4, 5, 40)), [], []
+    for _ in range(300):
+        runs = np.full(p.shape, 3.0)
+        runs.ravel()[rng.choice(runs.size, 60, replace=False)] = 1
+        found.append(P.arrival(rng.binomial(runs.astype(int), p).astype(float), runs)["luck"])
+        truth.append((P.weights(p, runs) * p * (1 - p) / runs).sum())
+    d = np.array(found) - np.array(truth)
+    assert abs(d.mean()) < 4 * d.std() / 300 ** 0.5 < 0.02 * np.mean(truth), (d.mean(), d.std(), np.mean(truth))
 
 
 def test_board_uses_the_repeats():
@@ -290,6 +315,57 @@ def test_reading():
             assert "Line 6" in str(e) and "maybe" in str(e)
         else:
             raise AssertionError("a result that is neither solved nor failed must be refused")
+
+
+def refusal(line):
+    """what the tool says about a table whose third line is wrong"""
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "runs.csv")
+        with open(f, "w") as o:
+            o.write("model,harness,task,run,solved\na,x,1,1,1\n" + line + "\n")
+        try:
+            P.read(f)
+        except SystemExit as e:
+            return str(e)
+    raise AssertionError(line + " must be refused")
+
+
+def test_nan_is_not_a_result():
+    """It counted as failed, without a word."""
+    s = refusal("a,x,2,1,nan")
+    assert "Line 3" in s and "solved needs 0 or 1" in s and "'nan'" in s, s
+
+
+def test_half_a_result_is_refused():
+    """So did this."""
+    s = refusal("a,x,2,1,0.5")
+    assert "Line 3" in s and "solved needs 0 or 1" in s and "'0.5'" in s, s
+
+
+def test_text_in_the_column_run_is_refused():
+    """It ended in a bare Python error."""
+    for text in ("first", "nan"):
+        s = refusal(f"a,x,2,{text},1")
+        assert "Line 3" in s and "run needs a number" in s and repr(text) in s, s
+
+
+def test_table_from_excel():
+    """Excel puts an invisible mark in front of a table in "CSV UTF-8", and the tool said that the column model was missing. Its older formats get a sentence."""
+    text = "model,harness,task,run,solved\r\nmod\u00e8le,x,1,1,1\r\nmod\u00e8le,x,2,1,0\r\n"
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "runs.csv")
+        with open(f, "wb") as o:
+            o.write(text.encode("utf-8-sig"))
+        passes, _, _, names = P.read(f)
+        assert passes.tolist() == [[[1, 0]]] and names == [["mod\u00e8le"], ["x"], ["1", "2"]]
+        with open(f, "wb") as o:
+            o.write(text.encode("cp1252"))
+        try:
+            P.read(f)
+        except SystemExit as e:
+            assert "CSV UTF-8" in str(e)
+        else:
+            raise AssertionError("a file that is not in UTF-8 must be refused")
 
 
 def test_wrong_input_gets_a_sentence_and_no_crash():

@@ -7,7 +7,7 @@ An AI agent is a language model in a *harness*: the program that gives it tools,
 1. **How much of a harness gain arrives on the next model.** We call this share beta. It can be computed even if every task was run only once.
 2. **What you may report after a rerun.** Repeating only some of the tasks can bend a score. Whether it does depends on who chose the tasks.
 
-The short answer to the first question: on the one board with many harnesses and repeated runs, 0.44 of a seen gain arrived (95% range 0.25 to 0.65 for other harnesses), and 0.63 if luck is taken out. On small boards the answer is mostly open.
+The short answer to the first question: on the one complete board with many harnesses and repeated runs, 0.44 of a seen gain arrived (95% range 0.25 to 0.65 for other harnesses), and 0.63 if luck is taken out. On small boards the answer is mostly open.
 
 The short answer to the second: decide about reruns before you look at the totals, and write down who chose the tasks.
 
@@ -106,7 +106,9 @@ We fixed 22 marks before we opened the results. 5 were missed and 1 couldn't be 
 | One more try for failed tasks, four lists | adds 6 to 8 points to the ten best systems, and not the same to everyone |
 | Everything run again because the totals were at most one task apart, four lists | the average of both runs shows 0.52 to 0.55 of the gap, the repair for disagreements only 0.16 to 0.20 |
 
-The last row and the row about the discount without a board were added after the exam. All numbers are in [results/](results/).
+These came after the exam: the last row, the rows about the 5 boards and about the discount without a board, and the comparison with "exactly half". All numbers are in [results/](results/).
+
+On Terminal-Bench 2.0 the tool gives the full gain of one model an error of 1.25, and the paper's Table 4 says 1.38: the table hides real models, the tool uses the formula 2(1 - beta), and on boards with holes the two differ.
 
 ## What it can't do
 
@@ -133,7 +135,7 @@ What we haven't found elsewhere: the rule beta > 1/(J + 1) for believing a harne
 | | |
 |---|---|
 | `points.py` | the tool, one file, needs only numpy |
-| `tests/test_points.py` | 22 tests, about ten seconds: `python tests/test_points.py`. Small worlds are counted out completely, and the advice of the tool is compared with the paper on 14 boards |
+| `tests/test_points.py` | 28 tests, about ten seconds: `python tests/test_points.py`. Small worlds are counted out completely, and the advice of the tool is compared with the paper on 14 boards |
 | `example/` | a public board with one run per task, and a tiny made-up table with reruns |
 | `data/boards.npz` | 14 public boards as counts, with their [sources and licenses](data/SOURCES.md) |
 | `results/` | every number behind the tables |

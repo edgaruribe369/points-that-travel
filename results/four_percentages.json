@@ -28,28 +28,28 @@
  },
  "Terminal-Bench 2.0 (practice board)": {
   "again": 0.16025,
-  "other_harness": 0.21408,
-  "other_model": 0.27284,
-  "both": 0.29198,
-  "model": 0.2668,
-  "harness": 0.06557,
-  "pair": 0.11878,
-  "luck": 0.54886,
+  "other_harness": 0.21225,
+  "other_model": 0.271,
+  "both": 0.29015,
+  "model": 0.26848,
+  "harness": 0.06598,
+  "pair": 0.11321,
+  "luck": 0.55232,
   "err": {
    "again": 0.00809,
-   "other_harness": 0.01079,
-   "other_model": 0.02209,
-   "both": 0.02207,
-   "model": 0.04668,
-   "harness": 0.01713,
-   "pair": 0.01646,
-   "luck": 0.03419
+   "other_harness": 0.01073,
+   "other_model": 0.02325,
+   "both": 0.02304,
+   "model": 0.0457,
+   "harness": 0.0174,
+   "pair": 0.01426,
+   "luck": 0.03671
   },
   "score": {
    "model": 0.84789,
    "harness": 0.07733,
-   "pair": 0.06595,
-   "luck": 0.00883
+   "pair": 0.06545,
+   "luck": 0.00933
   }
  },
  "HarnessTax, 60 tasks": {

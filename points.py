@@ -10,6 +10,7 @@ runs.csv has one line per run and the columns  model,harness,task,run,solved  (s
 A "gain" is what one model wins in score when harness h is swapped for harness g. The theorems are in paper/points.pdf."""
 import argparse
 import csv
+import io
 import sys
 from itertools import combinations
 
@@ -22,21 +23,30 @@ def read(path):
     """passes, runs: arrays (models, harnesses, tasks); first: result of the first run (nan where nothing was run)"""
     cell, words = {}, {"true": 1, "false": 0}
     try:
-        f = open(path, newline="")
+        with open(path, newline="", encoding="utf-8-sig") as f:      # with or without the mark that Excel puts in front
+            table = csv.DictReader(io.StringIO(f.read(), newline=""))
     except OSError as e:
         sys.exit(f"Cannot open {path}: {e.strerror}.")
-    with f:
-        table = csv.DictReader(f)
-        missing = [c for c in ("model", "harness", "task", "solved") if c not in (table.fieldnames or [])]
-        if missing:
-            sys.exit(f"{path} has no column {' and no column '.join(missing)}. The first line has to be: model,harness,task,run,solved")
-        for n, r in enumerate(table, 2):
-            s = (r["solved"] or "").strip().lower()
-            try:
-                solved = float(float(words.get(s, s)) >= 1)
-            except ValueError:
-                sys.exit(f"Line {n} of {path}: the column solved needs 0 or 1, and it says {r['solved']!r}.")
-            cell.setdefault((r["model"], r["harness"], r["task"]), []).append((float(r.get("run") or 0), solved))
+    except UnicodeDecodeError:
+        sys.exit(f"{path} is not in UTF-8. Excel calls this format \"CSV UTF-8\".")
+    missing = [c for c in ("model", "harness", "task", "solved") if c not in (table.fieldnames or [])]
+    if missing:
+        sys.exit(f"{path} has no column {' and no column '.join(missing)}. The first line has to be: model,harness,task,run,solved")
+
+    def number(text):
+        try:
+            return float(text)
+        except ValueError:
+            return float("nan")
+    for n, r in enumerate(table, 2):
+        s = (r["solved"] or "").strip().lower()
+        solved, run = number(words.get(s, s)), number(r.get("run") or 0)
+        if solved not in (0, 1):
+            sys.exit(f"Line {n} of {path}: the column solved needs 0 or 1, and it says {r['solved']!r}. "
+                     "Every line is one run. If a run has no result, write 0 if the system may have caused that, and leave the line out if not.")
+        if not np.isfinite(run):
+            sys.exit(f"Line {n} of {path}: the column run needs a number, and it says {r['run']!r}.")
+        cell.setdefault((r["model"], r["harness"], r["task"]), []).append((run, solved))
     if not cell:
         sys.exit(f"{path} has no runs.")
     names = [sorted({k[i] for k in cell}) for i in range(3)]
@@ -55,13 +65,15 @@ def read(path):
 def swaps(passes, runs, min_models=2, cover=0.8):
     """One line per swap of two harnesses that at least `min_models` models share.
     A model counts if it has runs in both harnesses on at least `cover` of the tasks; used are the tasks that all of these models share.
-      common : mean product of the gains of two DIFFERENT models   (free of luck, even with one run per task)
-      seen   : mean squared gain                                   (contains luck)
-      luck   : the part of `seen` that is luck                     (nan unless most of the runs were repeated)
-    and the same three task by task (common_t, seen_t, luck_t)."""
+      common   : mean product of the gains of two DIFFERENT models   (free of luck, even with one run per task)
+      seen     : mean squared gain                                   (contains luck)
+      luck     : the part of `seen` that is luck                     (nan if nothing was repeated)
+      repeated : share of the places that were run more than once
+    and the first three task by task (common_t, seen_t, luck_t). In `luck`, a place that was run once counts with the mean p(1-p) of the repeated places."""
     M, H, T = passes.shape
-    p = np.divide(passes, runs, out=np.full(passes.shape, np.nan), where=runs > 0)
-    v = np.divide(p * (1 - p), runs - 1, out=np.full(passes.shape, np.nan), where=runs > 1)     # unbiased for p(1-p)/runs
+    p, again = np.divide(passes, runs, out=np.full(passes.shape, np.nan), where=runs > 0), runs > 1
+    v = np.divide(p * (1 - p) * runs, runs - 1, out=np.full(passes.shape, np.nan), where=again)     # unbiased for p(1-p)
+    v = np.where(again, v, v[again].mean() if again.any() else np.nan) / np.maximum(runs, 1)
     out = []
     for h, g in combinations(range(H), 2):
         both = (runs[:, h] > 0) & (runs[:, g] > 0)
@@ -72,24 +84,24 @@ def swaps(passes, runs, min_models=2, cover=0.8):
         if t.sum() < 0.5 * T:
             continue
         d = p[m, h][:, t] - p[m, g][:, t]                       # gain of every model on every task
-        w = v[m, h][:, t] + v[m, g][:, t]
-        w = np.nanmean(w) if np.isfinite(w).mean() > 0.5 else np.nan
+        w = (v[m, h][:, t] + v[m, g][:, t]).mean()
         J, other = len(m), ~np.eye(len(m), dtype=bool)
         G = d.mean(1)
         out.append(dict(h=h, g=g, models=m, shared=t, tasks=int(t.sum()), gains=G, common=np.outer(G, G)[other].mean(), seen=(G ** 2).mean(), luck=w / t.sum(),
-                        common_t=((d.sum(0) ** 2 - (d ** 2).sum(0)) / (J * (J - 1))).mean(), seen_t=(d ** 2).mean(), luck_t=w))
+                        common_t=((d.sum(0) ** 2 - (d ** 2).sum(0)) / (J * (J - 1))).mean(), seen_t=(d ** 2).mean(), luck_t=w,
+                        repeated=(again[m, h][:, t].mean() + again[m, g][:, t].mean()) / 2))
     return out
 
 
 def arrival(passes, runs, min_models=2):
-    """beta = common / seen: the share of a gain that arrives on the next model. Every swap has the same weight."""
+    """beta = common / seen: the share of a gain that arrives on the next model. Every swap has the same weight.
+    Luck and what depends on it are nan unless nine tenths of the places were run more than once. With fewer, see `luck_from_repeats`."""
     s = swaps(passes, runs, min_models)
     if not s:
         return None
     a = {k: float(np.mean([x[k] for x in s])) for k in ("common", "seen", "common_t", "seen_t", "tasks")}
-    for k in ("luck", "luck_t"):                                # from the swaps whose runs were repeated, if these are more than half
-        v = np.array([x[k] for x in s])
-        a[k] = float(np.nanmean(v)) if np.isfinite(v).mean() > 0.5 else float("nan")
+    for k in ("luck", "luck_t"):
+        a[k] = float(np.mean([x[k] for x in s])) if np.mean([x["repeated"] for x in s]) >= 0.9 else float("nan")
     a.update(swaps=len(s), beta=a["common"] / a["seen"] if a["seen"] > 0 else float("nan"), typical=100 * a["seen"] ** 0.5)
     true = a["seen"] - a["luck"]
     a.update(luck_share=a["luck"] / a["seen"] if a["seen"] > 0 else float("nan"), portability=a["common"] / true if true > 0 else float("nan"), typical_true=100 * max(true, 0) ** 0.5 if np.isfinite(true) else float("nan"))

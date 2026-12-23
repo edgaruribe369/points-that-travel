@@ -1,5 +1,5 @@
 {
- "about": "Looked at after the exam (paper, sections 3, 6.3 and 7). Places: longest chain of systems in which each is clearly better than the next, all pairs at once, 95 percent. Saved: against reruns spread evenly, negative = loss. Numbers for ArXivMath are under CC BY-SA 4.0, like the data they come from.",
+ "about": "Looked at after the exam (paper, sections 3, 6.3 and 7). Places: longest chain of systems in which each is clearly better than the next, all pairs at once, 95 percent. Wrong leader: averaged over the luck, only the disputed tasks are run again. Saved: against reruns spread evenly, negative = loss. Numbers for ArXivMath are under CC BY-SA 4.0, like the data they come from.",
  "four_lists": {
   "SWE-rebench, Python": {
    "systems": 28,
@@ -12,7 +12,9 @@
     "+1.0": 8
    },
    "pairs_of_the_best_ten_at_least_one_task_apart": 39,
-   "wrong_leader_with_plain_averages": 0,
+   "wrong_leader_with_plain_averages_of_two_runs": 0,
+   "wrong_leader_with_plain_averages_of_three_runs": 0,
+   "wrong_leader_if_disputed_tasks_are_repeated_without_end": 2,
    "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
     "two_runs": 0.78028,
     "three_runs": 0.69785
@@ -29,7 +31,9 @@
     "+1.0": 8
    },
    "pairs_of_the_best_ten_at_least_one_task_apart": 41,
-   "wrong_leader_with_plain_averages": 1,
+   "wrong_leader_with_plain_averages_of_two_runs": 0,
+   "wrong_leader_with_plain_averages_of_three_runs": 1,
+   "wrong_leader_if_disputed_tasks_are_repeated_without_end": 2,
    "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
     "two_runs": 0.78986,
     "three_runs": 0.71811
@@ -46,7 +50,9 @@
     "+1.0": -14
    },
    "pairs_of_the_best_ten_at_least_one_task_apart": 43,
-   "wrong_leader_with_plain_averages": 1,
+   "wrong_leader_with_plain_averages_of_two_runs": 0,
+   "wrong_leader_with_plain_averages_of_three_runs": 1,
+   "wrong_leader_if_disputed_tasks_are_repeated_without_end": 2,
    "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
     "two_runs": 0.81978,
     "three_runs": 0.7538
@@ -63,7 +69,9 @@
     "+1.0": 19
    },
    "pairs_of_the_best_ten_at_least_one_task_apart": 41,
-   "wrong_leader_with_plain_averages": 0,
+   "wrong_leader_with_plain_averages_of_two_runs": 0,
+   "wrong_leader_with_plain_averages_of_three_runs": 0,
+   "wrong_leader_if_disputed_tasks_are_repeated_without_end": 1,
    "share_of_a_gap_that_plain_averages_keep_within_the_best_ten": {
     "two_runs": 0.85114
    }

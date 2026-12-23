@@ -1,5 +1,5 @@
 {
- "about": "Our own derived numbers for 16 public boards. Forecast errors: 1 = as good as expecting no gain. See the paper, appendix B.",
+ "about": "Our own derived numbers for 16 public boards. Forecast errors: 1 = as good as expecting no gain. Luck is measured where most places were run more than once, and the others count with the mean luck of these. See the paper, appendix B.",
  "boards": [
   {
    "board": "FrontierHarness v1.1 (exam board)",
@@ -48,9 +48,9 @@
    "largest_complete_part": null,
    "leave_one_out_error_models": 0.21405,
    "leave_one_out_error_harnesses": 0.21192,
-   "luck_share_measured": 0.06615,
+   "luck_share_measured": 0.07206,
    "luck_share_at_most": 0.09866,
-   "portability": 0.40114,
+   "portability": 0.4037,
    "forecast_error_one_known_model": {
     "full_gain": 1.37998,
     "discounted": 0.90822
@@ -223,9 +223,9 @@
    },
    "leave_one_out_error_models": 0.31723,
    "leave_one_out_error_harnesses": null,
-   "luck_share_measured": 0.46961,
+   "luck_share_measured": 0.53467,
    "luck_share_at_most": 0.55162,
-   "portability": -0.23628,
+   "portability": -0.26932,
    "forecast_error_one_known_model": {
     "full_gain": 2.25065,
     "discounted": 1.04641

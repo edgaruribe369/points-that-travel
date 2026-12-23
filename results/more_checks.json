@@ -94,7 +94,7 @@
   },
   "timeouts removed": {
    "arrival": 0.21358,
-   "portability": 0.33712
+   "portability": 0.34389
   },
   "only tasks of tb21 (45)": {
    "arrival": 0.4348,
@@ -199,7 +199,9 @@
  },
  "Harbor_Index_arrival": {
   "raw_result_of_the_verifier_used_in_the_paper": -0.16092,
-  "corrected_score_of_the_source": -0.07778
+  "corrected_score_of_the_source": -0.07778,
+  "results_that_only_the_corrected_score_has": 24,
+  "corrected_score_without_these_results": -0.15
  },
  "swaps_that_two_models_share": {
   "terminal_bench_2": 0.56054,
